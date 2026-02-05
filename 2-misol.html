@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>2-misol</h1>
+    <p>Kvadratning tomoni a berilgan. S = a * a formula orqali yuzasi aniqlansin.</p>
+     <form action="" class="form">
+         <label for="">a soni kiriting <input type="number" class="form-input-a" placeholder="a soni"></label>
+         <button type="submit">Jo'natish</button>
+     </form>
+     <hr>
+     <output class="result">Natijasi</output>
+
+     <script>
+        const elForm = document.querySelector(".form")
+        const elInputA = document.querySelector(".form-input-a")
+        const elResult = document.querySelector(".result")
+
+        elForm.addEventListener("submit" , function(evt){
+            evt.preventDefault()
+
+            let a = elInputA.value
+            let S = a*a
+
+            elResult.innerHTML = "Natija : " + S
+        })
+     </script>
+</body>
+</html>
