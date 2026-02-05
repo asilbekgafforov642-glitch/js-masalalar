@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= , initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>1 - misol</h1>
+    <p>Kvadratning tomoni a berilgan. P = 4 * a formula orqali perimetri aniqlansin.</p>
+    <form action="" class="form">
+        <label for="">a soni kiriting <input type="number" class="form-input-a" placeholder="a soni"></label>
+        <button type="submit">jo'natish</button>
+    </form>
+    <hr>
+    <output class="result">Natijasi</output>
+
+    <script>
+        const elForm = document.querySelector(".form")
+        const elInputA = document.querySelector(".form-input-a")
+        const elResult = document.querySelector(".result")
+
+
+        elForm.addEventListener("submit", function(evt){
+            evt.preventDefault()
+
+            let a = elInputA.value
+            let P = 4 * a
+
+            elResult.innerHTML = "Natija : " + P
+        })
+    </script>
+
+</body>
+</html>
