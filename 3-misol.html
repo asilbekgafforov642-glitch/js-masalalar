@@ -3,13 +3,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>3-misol</title>
 </head>
 <body>
-    <h1> 3-misol</h1>
-    <p>To’g’ri to’rtburchakning tomonlari a va b berilgan. Uning yuzasi S = a*b orqali va P=2*(a+b) orqali aniqlansin</p>
-    <form action="" class="form">
-        <label for="">a va b sonini kiriting <input type="number" class=""></label>
+    <h1>3-misol</h1>
+
+    <p>
+        To’g’ri to’rtburchakning tomonlari a va b berilgan.
+        Uning yuzasi S = a*b orqali va perimetri P = 2*(a+b) orqali aniqlansin.
+    </p>
+
+    <form class="form">
+        <label>
+            a ni kiriting:
+            <input type="number" class="form-input-a" placeholder="a">
+        </label>
+        <br><br>
+        <label>
+            b ni kiriting:
+            <input type="number" class="form-input-b" placeholder="b">
+        </label>
+        <br><br>
+        <button type="submit">Jo'natish</button>
     </form>
+
+    <hr>
+
+    <output class="result">Natija</output>
+
+    <script>
+        const elForm = document.querySelector(".form")
+        const elInputA = document.querySelector(".form-input-a")
+        const elInputB = document.querySelector(".form-input-b")
+        const elResult = document.querySelector(".result")
+
+        elForm.addEventListener("submit", function (evt) {
+            evt.preventDefault()
+
+            let a = Number(elInputA.value)
+            let b = Number(elInputB.value)
+
+            let S = a * b
+            let P = 2 * (a + b)
+
+            elResult.innerHTML = `
+                Yuzasi (S) = ${S} <br>
+                Perimetri (P) = ${P}
+            `
+        })
+    </script>
 </body>
 </html>
